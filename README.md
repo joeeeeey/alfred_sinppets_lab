@@ -7,3 +7,7 @@ Donwload the release at release page. Double click the file to add it into Alfre
 ## How to invoke
 - Install SinppetsLab.
 - Alfred keyword is `gists`
+
+## License
+
+This project is licensed under MITNC-1.0 (MIT + NO CLAUDE). See [LICENSE](LICENSE).
